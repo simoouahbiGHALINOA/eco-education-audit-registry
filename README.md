@@ -1,10 +1,14 @@
-# eco-education-audit-registry
+# ECO Education Audit Registry
 
-A tamper-evident audit registry that links records with cryptographic digest chains.
+An append-only Rust audit log for academic and workforce-training changes. Each validated change is SHA-256 hashed together with its sequence number and previous digest, creating a verifiable tamper-evident chain.
 
-## Domain
+## What is recorded
 
-This repository implements education operations behavior around learners and activity records.
+Records identify an actor, timestamp, academic or training subject, action, field, and before/after values. Typed subjects cover learners, instructors, courses, enrollments, assessments, credentials, and training sessions. The registry rejects incomplete/no-op changes and duplicate record IDs.
+
+## Integrity and limitations
+
+`AuditRegistry::append` is the only mutation API; records are exposed as an immutable slice. `verify` revalidates record contents, sequence numbers, links, and hashes. The chain is deterministic and detects accidental or unauthorized edits when checked against a trusted digest. It does not provide external key management, signatures, durable storage, access control, or protection if an attacker can rewrite the entire registry and its trusted checkpoints.
 
 ## Run
 
@@ -21,10 +25,4 @@ cargo test --all-targets
 cargo build --all-targets
 ```
 
-## Architecture
-
-- Typed Rust domain model
-- Explicit error types
-- Deterministic selection or integrity logic
-- Unit tests
-- GitHub Actions CI
+See [the architecture notes](docs/architecture.md) and [the project site](docs/index.html).
