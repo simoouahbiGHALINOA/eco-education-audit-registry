@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-education-audit-registry",
+  "iv": "UmujCDZEKytmZIuB",
+  "authTag": "mKf-5tbkDyV1e31p9hX1dQ",
+  "ciphertext": "g3gceGrLsCQ4ID_67IpXY88znWXA0zHhvC5l8_t5gCwjfebrtLP8Mj9HIWLRsF36Ik33JxfzLJCMALGBy1dPFPct1hdxXJB9XAb-mc9bIIQzfVjIkKHChGLZWKbhZa-gVf7KFa3qhp9mA_OL8cTiDHXhUvIGkeWCETFQC1Qeh1AMEYC0hr4gZKkd3JQ0XHlc_PBlo6rundkA61IRLuZqlFKxncSAyPhkog1vs5W6p0DWsNKwZF5EVdoo0-kTiar8zuIb5TFSYSwdYv8ExEm9pmfaFBvT62lq8cNBjNYNXcHWKMLShWtLppjA0QofuB3Jkzp0UM8Ezq3ei71zODxhatRnwLkmym3qhwUM46GfmrAx-NTRO0c8QjnlkMfo36E3KY462mNJd9oSaHMxxK9ySdRnGQAfF1sEgeN05zT6EepuLiyni4iZI2V6NJ0AjMNuuph0kPplbw1BqG-Ip6wiG3OU6aZlSbWwzfbWqf_EjIOwC-1xNJ1vg3yO4DKjsJ9uVSMeqiLA8bZS9PdGYMKJyNpvQuFdpCLi3roYqxBiVRcLbLCo5vSPvsNh2MfC28XAxzbec8GfTKf6Rthf6JxUKaWAN39GGrvmpPcpuZON2t0YQP5yu2jRPFiDdcm1As9zYQiSYARov9PN-b5W8o20U4HmPlGpUzDoc0sSIcU-zAPmY6V-g4Ap9rg_z6DRZOZJEG02usOED8scAN5GcpOzKEC904xWvicDgfqgajI9TJc7fQzDiY0iAxHudzLoTXeSQiFCctBe6m0WvQ",
+  "encryptedAt": "2026-12-11T06:37:28.566Z"
+}
