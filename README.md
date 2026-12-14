@@ -95,3 +95,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-education-audit-registry) | [README](https://github.com/simoouahbiGHALINOA/eco-education-audit-registry#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-education-audit-registry/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🎓 Education Audit Registry
+
+**About 📚:** Append-only academic and training change registry with validated 📋 SHA-256 chain integrity and tamper verification. | ECO-SYS
+
+🔏 **Website:** [https://simoouahbighalinoa.github.io/eco-education-audit-registry/](https://simoouahbighalinoa.github.io/eco-education-audit-registry/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥡
+
+🐳 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
